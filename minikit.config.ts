@@ -1,36 +1,20 @@
-const ROOT_URL =
-  process.env.NEXT_PUBLIC_URL ||
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : 'http://localhost:3000');
-
-/**
- * MiniApp configuration object. Must follow the Farcaster MiniApp specification.
- *
- * @see {@link https://miniapps.farcaster.xyz/docs/guides/publishing}
- */
-export const minikitConfig = {
+miniapp: {
+  id: "ritualchain",
+  name: "RitualChain",
+  description: "Your daily web3 rituals. Günlük tx ve deploy ile streak topla, puan kazan.",
+  homeUrl: "https://<senin-vercel-domainin>.vercel.app/miniapp",
+  iconUrl: "https://<senin-vercel-domainin>.vercel.app/icon.png",
+  splashImageUrl: "https://<senin-vercel-domainin>.vercel.app/splash.png",
+  splashBackgroundColor: "#0B0F1A",
+  primaryCategory: "productivity",
+  tags: ["daily", "web3", "streak", "base", "optimism", "celo"],
+  screenshotUrls: ["https://<senin-vercel-domainin>.vercel.app/screenshot1.png"],
+  ogTitle: "RitualChain — Daily Web3 Rituals",
+  ogDescription: "Her gün Base, Optimism ve Celo’da işlem yap, streak biriktir, puan kazan.",
+  ogImageUrl: "https://<senin-vercel-domainin>.vercel.app/og.png",
   accountAssociation: {
-    header: "",
-    payload: "",
-    signature: ""
+    header: "<gelecek adımda dolduracağız>",
+    payload: "<gelecek adımda dolduracağız>",
+    signature: "<gelecek adımda dolduracağız>",
   },
-  miniapp: {
-    version: "1",
-    name: "Cubey", 
-    subtitle: "Your AI Ad Companion", 
-    description: "Ads",
-    screenshotUrls: [`${ROOT_URL}/screenshot-portrait.png`],
-    iconUrl: `${ROOT_URL}/blue-icon.png`,
-    splashImageUrl: `${ROOT_URL}/blue-hero.png`,
-    splashBackgroundColor: "#000000",
-    homeUrl: ROOT_URL,
-    webhookUrl: `${ROOT_URL}/api/webhook`,
-    primaryCategory: "social",
-    tags: ["marketing", "ads", "quickstart", "waitlist"],
-    heroImageUrl: `${ROOT_URL}/blue-hero.png`, 
-    tagline: "",
-    ogTitle: "",
-    ogDescription: "",
-    ogImageUrl: `${ROOT_URL}/blue-hero.png`,
-  },
-} as const;
-
+},
